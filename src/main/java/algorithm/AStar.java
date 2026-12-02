@@ -6,6 +6,7 @@ import java.util.PriorityQueue;
 import java.util.TreeMap;
 import java.util.logging.Level;
 import java.util.logging.Logger;
+import java.util.HashMap;
 
 import org.apache.commons.math3.util.Precision;
 
@@ -63,7 +64,7 @@ public class AStar extends Algorithm {
 	
 	@Override
 	public Path getPath(Scenario scenario) {
-		Map<Coord,Label> labels = new TreeMap<Coord,Label>();//new HashMap<Coord,Label>();
+		Map<Coord,Label> labels = new HashMap<Coord,Label>();//new HashMap<Coord,Label>();
 		PriorityQueue<Label> heap = new PriorityQueue<>();
 		boolean[][] visited = new boolean[grid.getWidth()][grid.getHeight()];
 		
